@@ -1,0 +1,27 @@
+{
+  "name": "refresher",
+  "version": "1.0.0",
+  "description": "Node refresher",
+  "homepage": "https://github.com/deionog/node-refresher#readme",
+  "bugs": {
+    "url": "https://github.com/deionog/node-refresher/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/deionog/node-refresher.git"
+  },
+  "license": "ISC",
+  "author": "",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "lint": "eslint src/js"
+  },
+  "dependencies": {
+    "express": "^5.1.0"
+  },
+  "devDependencies": {
+    "eslint": "^9.39.1"
+  }
+}
